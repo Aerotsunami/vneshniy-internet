@@ -1,0 +1,147 @@
+{
+  "date": "2026-11-29",
+  "label": "Свежий выпуск",
+  "summary": "В выпуске — сообщения об использовании Starlink Ираном, браузерные инструменты, новые приложения и предупреждение Telegram для iPhone.",
+  "materials": [
+    {
+      "id": "iran-starlink-military",
+      "title": "Сообщается об использовании Starlink Ираном в операции",
+      "topic": "Связь и безопасность",
+      "isAi": false,
+      "body": [
+        "По сообщениям СМИ со ссылкой на Washington Post, Иран использовал спутниковую связь Starlink во время операции против военных объектов США на Ближнем Востоке.",
+        "Соединения могли применяться для координации ударов в первые дни конфликта.",
+        "Сообщается, что ситуация вызвала недовольство Илона Маска.",
+        "После этого SpaceX ввела более строгие требования к подтверждению личности пользователей."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
+          "date": "2026-11-29"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+          "date": "2026-11-28"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "browser-pdf-editor",
+      "title": "PDFbop добавил бесплатный редактор PDF в браузере",
+      "topic": "Браузерные сервисы",
+      "isAi": false,
+      "body": [
+        "На Hacker News появился проект PDFbop — бесплатный редактор PDF, работающий непосредственно в браузере.",
+        "Сервис не требует установки отдельной десктопной программы.",
+        "Запуск ориентирован на быстрые операции с PDF и доступен по отдельной веб-ссылке."
+      ],
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://pdfbop.com/",
+          "date": "2026-11-29"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "yalqen-open-browser",
+      "title": "Yalqen Browser предложил открытую альтернативу Arc",
+      "topic": "Браузеры",
+      "isAi": false,
+      "body": [
+        "Yalqen Browser появился в каталоге Product Hunt как открытый браузер.",
+        "Автор позиционирует проект как альтернативу Arc.",
+        "Продукт рассчитан прежде всего на разработчиков."
+      ],
+      "sources": [
+        {
+          "label": "Product Hunt",
+          "url": "https://www.producthunt.com/products/yalqen-browser",
+          "date": "2026-11-28"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "misma-savings-app",
+      "title": "Misma превратила накопления в игру",
+      "topic": "Финансовые приложения",
+      "isAi": false,
+      "body": [
+        "Инди-приложение Misma предлагает геймифицированный подход к накоплению денег.",
+        "Вместо привычных серий достижений пользователи могут развивать небольшую виртуальную ферму.",
+        "Рост виртуального хозяйства связывается с соблюдением бюджета и регулярными сбережениями.",
+        "Приложение стало героем независимого обзора в Indie App Spotlight."
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/11/28/indie-app-spotlight-misma-is-a-gamified-savings-app-that-helps-you-reach-your-goals/",
+          "date": "2026-11-28"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "women-sports-fan-app",
+      "title": "Новое приложение фокусируется на женском спорте",
+      "topic": "Спортивные сервисы",
+      "isAi": false,
+      "body": [
+        "Представлено новое приложение, которое должно изменить способ взаимодействия болельщиков с женским спортом.",
+        "Проект позиционируется как отдельная платформа для этой аудитории.",
+        "Сервис намеренно обходится без ставок на реальные деньги."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+          "date": "2026-11-28"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "skillland-agent-skills",
+      "title": "Skillland оценивает навык ИИ-агента до установки",
+      "topic": "Искусственный интеллект",
+      "isAi": true,
+      "body": [
+        "В Product Hunt появился сервис Skillland.",
+        "Он оценивает навыки ИИ-агентов до того, как пользователь установит их.",
+        "Таким образом сервис предлагает предварительную проверку возможностей агента."
+      ],
+      "sources": [
+        {
+          "label": "Product Hunt",
+          "url": "https://www.producthunt.com/products/skillland",
+          "date": "2026-11-28"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "telegram-ios-security-warning",
+      "title": "Telegram предупредил iPhone-пользователей на старом iOS",
+      "topic": "Мессенджеры",
+      "isAi": false,
+      "body": [
+        "Telegram начал отправлять пользователям iPhone предупреждения об устаревшей версии системы.",
+        "Платформа призывает установить самое актуальное доступное обновление iOS.",
+        "Мера касается пользователей устройств и приложений, ещё работающих на старых версиях ОС."
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions/",
+          "date": "2026-11-28"
+        }
+      ],
+      "check": []
+    }
+  ]
+}
