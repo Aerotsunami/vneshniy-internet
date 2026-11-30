@@ -1,0 +1,137 @@
+{
+  "date": "2026-11-30",
+  "label": "Свежий выпуск",
+  "summary": "В выпуске — ИИ-набор Amazon для офисных документов, переименование Grok Build, открытый DAW Device и обновления в экосистеме Apple.",
+  "materials": [
+    {
+      "id": "amazon-ai-office-suite",
+      "title": "Amazon запустил ИИ-набор для документов",
+      "topic": "Искусственный интеллект",
+      "isAi": true,
+      "body": [
+        "Amazon представила набор офисных приложений на базе ИИ-агентов.",
+        "Агенты способны редактировать документы, оставлять комментарии и работать с таблицами и презентациями.",
+        "Quick Docs должен стать доступен в декабре.",
+        "Quick Sheets и Quick Slides планируется выпустить месяцем позже."
+      ],
+      "sources": [
+        {
+          "label": "Ars Technica",
+          "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+          "date": "2026-11-30"
+        },
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2331109/amazon-ai-workspace-launches-docs-sheets-and-slides-apps/",
+          "date": "2026-11-30"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "grok-build-cursor",
+      "title": "Cursor стал Grok Build",
+      "topic": "Инструменты разработки",
+      "isAi": true,
+      "body": [
+        "Продукт Cursor получил новое имя Grok Build.",
+        "SpaceX объединяет так ИИ-инструменты для разработки под одним брендом.",
+        "Обновление принесло более быстрый интерфейс десктопного приложения.",
+        "Терминальное приложение в обновленной линейке также получили новую версию."
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/",
+          "date": "2026-11-30"
+        },
+        {
+          "label": "Hacker News",
+          "url": "https://grok.com/product/build",
+          "date": "2026-11-30"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "device-open-daw",
+      "title": "Появился бесплатный открытый DAW Device",
+      "topic": "Музыкальные инструменты",
+      "isAi": false,
+      "body": [
+        "В Hacker News представили Device — бесплатную цифровую аудиостанцию.",
+        "Проект распространяется как открытое программное обеспечение.",
+        "Версии доступны для macOS, Windows и Linux.",
+        "Запуск дает пользователям кроссплатформенную альтернативу среди настольных DAW."
+      ],
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://devicedaw.github.io/",
+          "date": "2026-11-30"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "wine-apple-silicon",
+      "title": "Wine получил поддержку Apple Silicon",
+      "topic": "Операционные системы",
+      "isAi": false,
+      "body": [
+        "Wine получил нативную поддержку процессоров Apple Silicon.",
+        "Теперь программа запускает Windows-среду на новых Mac без Rosetta 2.",
+        "По описанию этой реализации, отказ от прослойки должен улучшить производительность.",
+        "Обновление расширяет возможность запускать Windows-приложения в macOS."
+      ],
+      "sources": [
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2331352/wine-gets-native-apple-silicon-support-for-all-of-your-windows-emulation-needs/",
+          "date": "2026-11-30"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "sat-data-breach",
+      "title": "College Board сообщила о утечке данных участников SAT",
+      "topic": "Кибербезопасность",
+      "isAi": false,
+      "body": [
+        "College Board сообщила о утечке имен и адресов электронной почты.",
+        "Данные затронули студентов и специалистов, связанных с экзаменом SAT и тестами Advanced Placement.",
+        "В организации считают, что злоумышленник мог использовать сложные ИИ-инструменты.",
+        "Информация об атаке ранее была передана NPR."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+          "date": "2026-11-30"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "iphone-duo-repair-policy",
+      "title": "Apple поменяла подход к ремонту iPhone Duo",
+      "topic": "Мобильные устройства",
+      "isAi": false,
+      "body": [
+        "Apple отказывается от замены всего устройства при трещинах внутреннего дисплея iPhone Duo.",
+        "Организации сообщают, что сервисные центры получили запасные части.",
+        "Теперь приоритет отдается ремонту конкретного проблемного компонента.",
+        "Изменение касается устройств с дефектами внутреннего экрана."
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/11/30/apple-reportedly-moves-away-from-unit-replacements-for-cracked-iphone-duo-displays/",
+          "date": "2026-11-30"
+        }
+      ],
+      "check": []
+    }
+  ]
+}
