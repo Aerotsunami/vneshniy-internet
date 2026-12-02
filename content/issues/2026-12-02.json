@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-02",
+  "label": "Свежий выпуск",
+  "summary": "В выпуске — аренда GPU Huawei, смена операторов самокатных сервисов, новые приложения Meta и Claude и открытая модель Amazon Ergo.",
+  "materials": [
+    {
+      "id": "huawei-cloud-gpu-rental",
+      "title": "Huawei Cloud сдает GPU-кластеры пользователям",
+      "topic": "Облачные вычисления",
+      "isAi": false,
+      "body": [
+        "Huawei Cloud начала предлагать аренду своих флагманских GPU-кластеров за пределами Китая.",
+        "В основе предложения стоит линейка процессоров Ascend, а публичная версия анонса называет это запуском международного направления.",
+        "Материалы подчеркивают ограничения на официальное использование оборудования Nvidia.",
+        "Таким образом Huawei пытается вывести собственные ускорители на рынок облачных вычислений как операционный сервис."
+      ],
+      "sources": [
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893",
+          "date": "2026-12-02"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "bolt-bird-scooter-permits",
+      "title": "Bolt принимает маршруты самокатов Bird",
+      "topic": "Микромобильность",
+      "isAi": false,
+      "body": [
+        "Эстонская компания Bolt начинает замещать Bird в нескольких американских городах.",
+        "По сообщению TechCrunch, речь идет о разрешениях на работу проката самокатов.",
+        "Bird отозвала свои разрешения в нескольких десятках городов.",
+        "Переход позволил Bolt занять освободившиеся площадки и продолжить работу сервиса проката."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
+          "date": "2026-12-01"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "meta-irl-local-events",
+      "title": "Meta создает приложение для локальных событий",
+      "topic": "Социальные приложения",
+      "isAi": false,
+      "body": [
+        "Meta работает над приложением IRL для поиска мероприятий рядом.",
+        "Сервис должен показывать интересные события и мероприятия, популярные у друзей.",
+        "Приложение планируется выпустить для iOS и Android.",
+        "Листинг в App Store уже доступен, как и первая публичная информация о продукте."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
+          "date": "2026-12-01"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "itch-indie-game-festival",
+      "title": "itch.io запускает фестиваль инди-игр",
+      "topic": "Игровые сервисы",
+      "isAi": false,
+      "body": [
+        "Платформа itch.io объявила о проведении фестиваля для не вышедших инди-игр.",
+        "Он пройдет в конце февраля.",
+        "Анонс появился на следующий день после отмены Valve февральского Steam Next Fest на 2027 год.",
+        "События Steam Next Fest до этого служили крупным маркетинговым каналом для издателей и инди-разработчиков."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
+          "date": "2026-12-01"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "amazon-ergo-open-weight-model",
+      "title": "Amazon Ergo выходит как открытая ИИ-модель",
+      "topic": "Искусственный интеллект",
+      "isAi": true,
+      "body": [
+        "AWS выпустила первую самостоятельно разработанную open-weight модель Ergo.",
+        "Модель позиционируется как американская альтернатива закрытым сервисам крупных ИИ-поставщиков.",
+        "Целью является защита корпоративных промтов и данных от передачи сторонним разработчикам.",
+        "В таком виде Ergo рассчитана прежде всего на использование компаниями в их собственных системах."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "date": "2026-12-01"
+        },
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
+          "date": "2026-12-02"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "claude-apple-watch-app",
+      "title": "Claude появился на Apple Watch",
+      "topic": "Искусственный интеллект",
+      "isAi": true,
+      "body": [
+        "Anthropic выпустила отдельное приложение Claude для Apple Watch.",
+        "Пользователи получают доступ к ИИ-помощнику с часов через голосовые команды.",
+        "Поддержка watchOS появилась в обновленной версии приложения Claude для iPhone.",
+        "Это превращает часы в еще один интерфейс для разговоров с чат-ботом."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+          "date": "2026-12-01"
+        },
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/",
+          "date": "2026-12-01"
+        }
+      ],
+      "check": []
+    }
+  ]
+}
