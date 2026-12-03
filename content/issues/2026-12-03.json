@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-03",
+  "label": "Свежий выпуск",
+  "summary": "В выпуске — Gemini 4 Live, модельный индекс HPE для ИИ-агентов, расширение Waymo и обновления сервисов Mastodon, Proton и GitHub.",
+  "materials": [
+    {
+      "id": "gemini-4-live-voice",
+      "title": "Google выпустил Gemini 4 Live",
+      "topic": "Искусственный интеллект",
+      "isAi": true,
+      "body": [
+        "Google представила обновленную голосовую модель Gemini 4 Live.",
+        "По данным компании, новая версия должна отвечать в три раза быстрее предыдущего поколения.",
+        "Для разработчиков появилась возможность подключать проактивный анализ живого видео или содержимого экрана.",
+        "Также анонсирована отдельная функция Gemini 4 Live Translate для перевода речи."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "date": "2026-12-02"
+        },
+        {
+          "label": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+          "date": "2026-12-02"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "hpe-x10000-ai-agents",
+      "title": "HPE добавил индекс для ИИ-агентов",
+      "topic": "Корпоративные системы",
+      "isAi": true,
+      "body": [
+        "HPE представила систему X10000 с индексом контекста для ИИ-агентов.",
+        "Хранилищный сервис должен давать агентам возможность находить нужные сведения в финансовых документах.",
+        "Компания сообщает, что такая схема потребовала до 88 процентов меньше токенов, чем поиск только по векторным индексам.",
+        "Это преимущество связывается с хранилищем контекста и сравнением ответов на финансовых документах."
+      ],
+      "sources": [
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/03/partner-content-hpes-x10000-context-graph-gives-ai-agents-a-place-to-look/5312621",
+          "date": "2026-12-03"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "waymo-teens-six-cities",
+      "title": "Waymo расширил поездки для подростков",
+      "topic": "Автономный транспорт",
+      "isAi": false,
+      "body": [
+        "Waymo начал разрешать подросткам пользоваться своими роботакси еще в шести городах.",
+        "После расширения пользователи-подростки смогут пользоваться сервисом в восьми городах.",
+        "Это изменяет доступ к автономным поездкам для более молодой возрастной группы.",
+        "Сам сервис остается роботаки-продуктом Waymo, а не обычным заказом через личного водителя."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+          "date": "2026-12-02"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "proton-mail-ios-search",
+      "title": "Proton Mail научился искать внутри шифрованных писем",
+      "topic": "Приватные сервисы",
+      "isAi": false,
+      "body": [
+        "Proton расширила поиск содержимого шифрованных писем на iOS-приложение.",
+        "Теперь пользователи могут искать прямо внутри переписки, не отказываясь от шифрования.",
+        "Раньше поиск в содержимом не был доступен с iPhone таким же способом.",
+        "Изменение затрагивает само приложение и работу с приватной почтой на мобильном устройстве."
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/02/proton-mail-expands-encrypted-email-content-search-to-ios/",
+          "date": "2026-12-02"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "mastodon-custom-feeds",
+      "title": "Mastodon обновил приложение",
+      "topic": "Социальные сети",
+      "isAi": false,
+      "body": [
+        "Децентрализованная социальная сеть Mastodon выпустила обновление приложения с новым дизайном.",
+        "Основной акцент сделан на пользовательских лентах.",
+        "Функции обновления должны облегчить настройку того, что видит пользователь.",
+        "Таким образом приложение дает больше контроля над контентом в децентрализованной сети."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
+          "date": "2026-12-02"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "registreasy-docker-registry",
+      "title": "Registreasy предлагает локальный Docker Registry",
+      "topic": "Инструменты разработки",
+      "isAi": false,
+      "body": [
+        "Разработчик представил проект Registreasy для собственного Docker Registry.",
+        "Проект запускается в одном контейнере и использует две простые учетные записи.",
+        "Одна учетная запись предназначена для загрузки образов, другая — для чтения.",
+        "При необходимости можно разрешить загрузку образов и без пароля."
+      ],
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://github.com/dellarb/registreasy",
+          "date": "2026-12-03"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "apple-removes-fake-meta-apps",
+      "title": "Apple удалил поддельные приложения Meta Ads",
+      "topic": "Кибербезопасность",
+      "isAi": false,
+      "body": [
+        "Apple удалил из App Store 19 приложений, выдававших себя за инструменты Meta Ads Manager.",
+        "Исследователь безопасности обнаружил поддельные приложения и передал информацию Apple.",
+        "Две копии даже размещались в рекламных позициях над официальным приложением Meta.",
+        "После проверки магазин снял все перечисленные подделки с публикации."
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/02/apple-pulls-19-fake-meta-ads-manager-apps-from-the-app-store-following-security-investigation/",
+          "date": "2026-12-02"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "post-quantum-joint-statement",
+      "title": "Крупные tech-компании поддержали переход к постквантовой криптографии",
+      "topic": "Кибербезопасность",
+      "isAi": false,
+      "body": [
+        "Apple и семь других крупных технологических компаний поддержали совместное обращение о переходе к постквантовой криптографии.",
+        "Заявление опубликовано также среди материалов OpenAI и Anthropic.",
+        "Компании призывают ускорить замену нынешних методов шифрования.",
+        "Отдельные материалы связывают необходимость перехода с усилением ИИ-криптоанализа."
+      ],
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+          "date": "2026-12-03"
+        },
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "date": "2026-12-03"
+        },
+        {
+          "label": "CISA",
+          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+          "date": "2026-12-03"
+        }
+      ],
+      "check": []
+    }
+  ]
+}
