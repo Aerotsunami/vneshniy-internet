@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-04",
+  "label": "Свежий выпуск",
+  "summary": "В выпуске — виджеты Sonos, межприложенные чаты WhatsApp в ЕС, восстановление Project Gutenberg и кибератаки с крупными утечками данных.",
+  "materials": [
+    {
+      "id": "sonos-ios-home-widgets",
+      "title": "Sonos добавил виджеты для iPhone",
+      "topic": "Мобильные приложения",
+      "isAi": false,
+      "body": [
+        "Sonos выпустила обновление iOS-приложения с тремя виджетами для главного экрана iPhone.",
+        "Виджеты дают быстрый доступ к управлению воспроизведением и избранному, не открывая приложение целиком.",
+        "Отдельный виджет Recently Played запускает недавно прослушанную музыку одним нажатием.",
+        "Обновление продолжает развитие iOS-функций Sonos после поддержки Live Activities, появившейся летом."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+          "date": "2026-12-04"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "whatsapp-eu-third-party-chats",
+      "title": "WhatsApp открывает групповые чаты сторонним сервисам ЕС",
+      "topic": "Мессенджеры",
+      "isAi": false,
+      "body": [
+        "Meta разрешила пользователям WhatsApp в Европейском союзе вступать в групповые чаты с приложений сторонних разработчиков.",
+        "Это первый запуск межплатформенных групповых бесед для WhatsApp.",
+        "Изменение дает внешним приложениям возможность подключаться к многоучастниковым чатам WhatsApp."
+      ],
+      "sources": [
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+          "date": "2026-12-04"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "bbc-iplayer-apple-tv-4k",
+      "title": "BBC iPlayer для Apple TV получил 4K",
+      "topic": "Стриминговые сервисы",
+      "isAi": false,
+      "body": [
+        "Приложение BBC iPlayer для Apple TV наконец запустило воспроизведение в 4K.",
+        "Обновление сопровождают изменения интерфейса и навигации.",
+        "Поддержка стала доступна в новой версии приложения для телевизионного Apple TV."
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/04/bbc-iplayer-for-apple-tv-finally-supports-4k/",
+          "date": "2026-12-04"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "woolworths-loyalty-data-breach",
+      "title": "Woolworths приостановил лояльность после утечки данных",
+      "topic": "Кибербезопасность",
+      "isAi": false,
+      "body": [
+        "Австралийский ритейлер Woolworths временно приостановил работу программы лояльности после кибератаки.",
+        "Компания заявила о компрометации персональной информации 14 миллионов участников программы.",
+        "Утечка затронула PII — персональные идентифицирующие сведения участников.",
+        "Woolworths также предупредила, что атакующие могут получить доступ к накопленным баллам лояльности."
+      ],
+      "sources": [
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540",
+          "date": "2026-12-04"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "project-gutenberg-vandalism-offline",
+      "title": "Project Gutenberg восстанавливается после атаки",
+      "topic": "Кибербезопасность",
+      "isAi": false,
+      "body": [
+        "Бесплатная библиотека Project Gutenberg оказалась офлайн после вандализма.",
+        "Злоумышленник превратил страницы книг в сеть ссылок на порнографический контент.",
+        "Библиотека сообщила, что устранение повреждений заняло три дня.",
+        "Сайт все еще ожидал разрешения университетского хостинга на полное возвращение в работу."
+      ],
+      "sources": [
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+          "date": "2026-12-04"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "tech-zity-vilnius-campus",
+      "title": "В Вильнюсе открылся крупный Tech Zity Campus",
+      "topic": "Технологические экосистемы",
+      "isAi": false,
+      "body": [
+        "Технологический кампус Tech Zity официально открылся в бывшей текстильной фабрике в Вильнюсе.",
+        "Проект нацелен стать крупнейшим технологическим кампусом в Европе.",
+        "Запуск проходит на фоне масштабирования литовской технологической сцены."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+          "date": "2026-12-04"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "nutanix-not-a-cloud-virtualization",
+      "title": "Nutanix запустила серверную виртуализацию «не облако»",
+      "topic": "Корпоративные системы",
+      "isAi": false,
+      "body": [
+        "Nutanix представила собственное предложение для серверной виртуализации.",
+        "Компания разрабатывает его как локальную альтернативу облачной модели.",
+        "Новый продукт выходит на рынок в момент конкуренции за клиентов VMware."
+      ],
+      "sources": [
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/virtualization/2026/12/04/nutanix-goes-low-with-its-own-not-a-cloud-server-virtualization-offering/5314521",
+          "date": "2026-12-04"
+        }
+      ],
+      "check": []
+    }
+  ]
+}
