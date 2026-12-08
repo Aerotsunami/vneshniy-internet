@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-08",
+  "label": "Свежий выпуск",
+  "summary": "В выпуске — приложения для обработки видео и облачного гейминга, обновление SQLite, исправление уязвимости ядра Linux и новые ИИ-инструменты от Google и Nori.",
+  "materials": [
+    {
+      "id": "afterparty-video",
+      "title": "AfterParty превращает готовое видео в версии для соцсетей",
+      "topic": "Мобильные приложения",
+      "isAi": false,
+      "body": [
+        "Создатели LumaFusion выпустили приложение AfterParty для iPadOS и macOS.",
+        "После экспорта оно берет готовый ролик и готовит отдельные версии для YouTube, TikTok и Instagram.",
+        "Сервис рассчитан на постпродакшн-задачи: вертикальный монтаж, Reels, миниатюры, субтитры и описание с главами.",
+        "AfterParty стал первым релизом LumaTouch с момента выхода мобильного редактора LumaFusion."
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/08/lumafusion-makers-afterparty-turns-finished-videos-into-youtube-tiktok-instagram-versions/",
+          "date": "2026-12-08"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "vampire-survivors-netflix",
+      "title": "Vampire Survivors приходит в облачную игру Netflix",
+      "topic": "Видеоигры",
+      "isAi": false,
+      "body": [
+        "Netflix добавляет Vampire Survivors в список игр для телевизоров.",
+        "Проект можно запускать из облака и управлять им телефоном как контроллером.",
+        "Версия Netflix Edition включает дополнения Legacy of the Moonspell, Tides of Foscari и Legacy of the Bloodmoon.",
+        "Игра стала частью расширяющейся линейки облачных игр сервиса."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+          "date": "2026-12-08"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "gta-vi-samsung-tvs",
+      "title": "GTA VI стала доступна на телевизорах Samsung без консоли",
+      "topic": "Видеоигры",
+      "isAi": false,
+      "body": [
+        "Microsoft расширила доступ к Grand Theft Auto VI через Xbox Cloud Gaming.",
+        "Теперь игру можно запускать на выбранных умных телевизорах Samsung.",
+        "Для этого не нужны Xbox One или Xbox Series S / X.",
+        "Облачный сервис выводит консольную игру непосредственно на большой экран."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+          "date": "2026-12-08"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "sqlite-3550",
+      "title": "SQLite 3.55.0 завершает эпоху полностью человеческого исходника",
+      "topic": "Разработка ПО",
+      "isAi": false,
+      "body": [
+        "Вышла версия SQLite 3.55.0.",
+        "Создатель базы данных начал обращаться за помощью к программирующим ассистентам.",
+        "Причиной стал поток ИИ-сгенерированных отчетов об ошибках, который обрушился на небольшую команду.",
+        "Обновление подчеркивает изменение процесса разработки проекта, ранее писавшегося полностью людьми."
+      ],
+      "sources": [
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
+          "date": "2026-12-08"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "linux-kernel-vulnerability",
+      "title": "Девятилетняя ошибка ядра Linux позволяет перехватывать трафик",
+      "topic": "Кибербезопасность",
+      "isAi": false,
+      "body": [
+        "Исследователи описали уязвимость ядра Linux возрастом девять лет.",
+        "Она может дать атакующим возможность подслушивать сетевой трафик.",
+        "Предполагается также возможность захвата сетевых соединений.",
+        "Публикация настойчиво рекомендует проверить уровень обновления ядра."
+      ],
+      "sources": [
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371",
+          "date": "2026-12-08"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "oak-ridge-magnetless-motor",
+      "title": "Oak Ridge представил мотор без редкоземельных магнитов",
+      "topic": "Энергетика",
+      "isAi": false,
+      "body": [
+        "В Oak Ridge разработали беспроводной электромотор без редкоземельных магнитов.",
+        "Новая конструкция обещает меньший размер.",
+        "В ней задействовано меньше механических частей, которые могут изнашиваться.",
+        "Проект может снизить сложность систем передачи энергии."
+      ],
+      "sources": [
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/science/2026/12/08/oak-ridge-motor-gives-rare-earth-magnets-the-brush-off/5315276",
+          "date": "2026-12-08"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "nano-banana-3",
+      "title": "Google выпустил Nano Banana 3 с прозрачностью и слоями",
+      "topic": "Искусственный интеллект",
+      "isAi": true,
+      "body": [
+        "Google начал распространять новую ИИ-модель генерации изображений Nano Banana 3.",
+        "Модель поддерживает разбиение картинки на слои и неразрушающее редактирование.",
+        "Появилась генерация прозрачных изображений.",
+        "Обновление доступно в экосистеме Gemini вместе с новым редактором изображений."
+      ],
+      "sources": [
+        {
+          "label": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+          "date": "2026-12-08"
+        },
+        {
+          "label": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "date": "2026-12-08"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "nori-family-ai-agent",
+      "title": "Nori выпустил ИИ-агента SuperNori для семейных задач",
+      "topic": "Искусственный интеллект",
+      "isAi": true,
+      "body": [
+        "Стартап Nori представил ИИ-агента SuperNori для повседневной организации семейной жизни.",
+        "Агент может планировать приемы пищи.",
+        "Он способен оформлять заказы продуктов, совершать телефонные звонки и упорядочивать семейные документы.",
+        "Запуск переводит ИИ-ассистента из режима советов в конкретное исполнение бытовых задач."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+          "date": "2026-12-08"
+        }
+      ],
+      "check": []
+    }
+  ]
+}
