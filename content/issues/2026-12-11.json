@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-11",
+  "label": "Свежий выпуск",
+  "summary": "В выпуске — ИИ-агент в Google Messages, новый почтовый помощник Sunflower, прямая покупка через YouTube и обновления Android и Philips Hue.",
+  "materials": [
+    {
+      "id": "instinct-google-messages",
+      "title": "Instinct приходит в Google Messages через RCS",
+      "topic": "ИИ-агенты",
+      "isAi": true,
+      "body": [
+        "Instinct расширяет доступ к своему ИИ-агенту через Google Messages.",
+        "Партнерство с Google использует RCS: пользователи могут общаться с помощником без установки нового приложения.",
+        "Это переводит агента из отдельного сервиса в привычную переписку.",
+        "Запуск делает взаимодействие доступным прямо в системном интерфейсе сообщений."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+          "date": "2026-12-10"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "sunflower-ai-email",
+      "title": "Sunflower запускает ИИ-приложение для спокойного почтового ящика",
+      "topic": "Стартапы",
+      "isAi": true,
+      "body": [
+        "ИИ-приложение Sunflower персонализирует почтовый ящик и снижает количество бесполезного шума.",
+        "Помощник помогает отвечать на письма в голосе самого пользователя.",
+        "Конкретная задача продукта — сделать массовую обработку почты менее перегруженной.",
+        "Компания сообщила о привлечении 4,2 миллиона долларов на начальном этапе финансирования."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+          "date": "2026-12-10"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "youtube-direct-checkout",
+      "title": "Google запускает покупку товаров прямо в рекламе YouTube",
+      "topic": "Онлайн-покупки",
+      "isAi": false,
+      "body": [
+        "Google обновил протокол для розничной торговли.",
+        "Пользователям в США предлагается оформлять покупку в мобильном приложении YouTube и на телевизорах.",
+        "Оплата должна происходить без отдельного перехода по цепочке внешних экранов.",
+        "Обновление связывает рекламную карточку с полноценной покупкой внутри экосистемы YouTube."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+          "date": "2026-12-10"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "quick-share-auto-backup",
+      "title": "Quick Share научился автоматически копировать фото на Windows",
+      "topic": "Android",
+      "isAi": false,
+      "body": [
+        "Android получит автоматическую резервную копию фотографий на компьютер с Windows.",
+        "Для этого используется функция Quick Share.",
+        "Решение должно сократить потребность в облачном хранилище и USB-кабеле.",
+        "Пользователю остается выбрать перенос как способ резервного сохранения изображений."
+      ],
+      "sources": [
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2342106/android-quick-share-auto-backup-photos-windows/",
+          "date": "2026-12-10"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "philips-hue-apple-home",
+      "title": "Камеры и дверной звонок Philips Hue появились в Apple Home",
+      "topic": "Умный дом",
+      "isAi": false,
+      "body": [
+        "Проводные камеры и видеодверные звонки Secure от Philips Hue получили поддержку Apple Home.",
+        "Устройства теперь могут передавать видео в экосистему Apple.",
+        "Через Apple Home доступны live-видео и уведомления.",
+        "Обновление расширяет совместимость оборудования Philips Hue с другим умным домом."
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/10/philips-hue-doorbell-and-cameras-just-got-more-useful-with-apple-home/",
+          "date": "2026-12-10"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "alta-rare-earth",
+      "title": "Стартап Alta предлагает очищать редкоземельные металлы из электронной утиль",
+      "topic": "Энергетика",
+      "isAi": false,
+      "body": [
+        "Стартап Alta разработал процесс извлечения редкоземельных металлов из электронных отходов.",
+        "Компания планирует масштабировать переработку этих материалов.",
+        "Редкоземельные элементы нужны для магнитов в бытовой технике и оружейных системах.",
+        "Проект предлагает более чистую внутреннюю альтернативу поставкам стратегического сырья для США."
+      ],
+      "sources": [
+        {
+          "label": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+          "date": "2026-12-10"
+        }
+      ],
+      "check": []
+    }
+  ]
+}
