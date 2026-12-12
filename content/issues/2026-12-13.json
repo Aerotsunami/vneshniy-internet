@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-13",
+  "label": "Свежий выпуск",
+  "summary": "В выпуске — оповещения WhatsApp о мошенничестве, призыв Ledger перенести средства и новые приложения для дома, поездок и оплаты.",
+  "materials": [
+    {
+      "id": "whatsapp-scam-alert-tool",
+      "title": "WhatsApp запускает на устройстве защиту от мошенников",
+      "topic": "Мессенджеры",
+      "isAi": true,
+      "body": [
+        "WhatsApp получил инструмент для предупреждения о потенциальных мошеннических чатах.",
+        "Новый ИИ-детектор работает локально на устройстве.",
+        "При подозрении сервис временно приостанавливает переписку.",
+        "Пользователю предлагаются безопасные альтернативы дальнейших действий."
+      ],
+      "sources": [
+        {
+          "label": "Wired",
+          "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+          "date": "2026-12-12"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "ledger-taproot-funds",
+      "title": "Ledger просит пользователей Taproot перенести биткоины",
+      "topic": "Криптовалюты",
+      "isAi": false,
+      "body": [
+        "Ledger подтвердил уязвимость в старых версиях своего приложения для Bitcoin.",
+        "Риск затрагивает адреса Taproot, начинающиеся с bc1p.",
+        "Компания советует тем, кто отправлял средства с этих адресов через приложение старше версии 2.6.0, считать весь счет уязвимым.",
+        "Пользователям с затронутыми адресами предлагается перевести средства."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+          "date": "2026-12-12"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "eve-online-security-update",
+      "title": "Разработчики EVE Online сообщают о взломе",
+      "topic": "Игры",
+      "isAi": false,
+      "body": [
+        "Инцидент получил краткое название «EVE Online Hacked» в пользовательском потоке новостей.",
+        "Официальное сообщение EVE опубликовано в разделе security update.",
+        "Сообщение датировано 11 декабря 2026 года.",
+        "В доступном кратком описании нет дополнительных сведений о масштабе или причинах взлома."
+      ],
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026",
+          "date": "2026-12-12"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "skylight-buddy-routine-device",
+      "title": "Skylight Buddy превращает рутину детей в игру",
+      "topic": "Умный дом",
+      "isAi": false,
+      "body": [
+        "Skylight представил новое устройство Buddy для семей с детьми.",
+        "Buddy работает как тренер привычек и напоминает о домашних делах.",
+        "Среди примеров — чистка зубов и заправка кровати.",
+        "Устройство переводит выполнение рутинных задач в формат игры."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+          "date": "2026-12-12"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "tunelapse-commute-playlists",
+      "title": "Tunelapse подбирает плейлист под время поездки",
+      "topic": "Мобильные приложения",
+      "isAi": false,
+      "body": [
+        "Indie-приложение Tunelapse создает плейлисты, рассчитанные на длительность поездки.",
+        "Обычная проблема: дорожный набор может быть короче или длиннее маршрута.",
+        "Tunelapse подбирает музыку так, чтобы в нужный момент закончились и дорога, и подборка.",
+        "Приложение ориентировано на пользователей, которые хотят избежать случайных пауз и пропущенных любимых треков."
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/12/indie-app-spotlight-tunelapse-creates-perfectly-tuned-playlists-for-your-commute/",
+          "date": "2026-12-12"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "apple-pay-paypal-pay-later",
+      "title": "Apple Pay получил оплату частями через PayPal",
+      "topic": "Онлайн-покупки",
+      "isAi": false,
+      "body": [
+        "Apple Pay расширяет выбор сервиса покупки с рассрочкой.",
+        "В iPhone и iPad появляется дополнительная опция PayPal Pay Later.",
+        "Изначально сервис доступен для пользователей в США.",
+        "Это позволяет выбрать PayPal вместо встроенных способов оплаты Apple Pay."
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/12/paypal-pay-later-apple-pay/",
+          "date": "2026-12-12"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "zinc-ocaml-cpu-fpga",
+      "title": "Zinc переносит OCaml-CPU на FPGA",
+      "topic": "Аппаратное обеспечение",
+      "isAi": false,
+      "body": [
+        "Проект Zinc представляет процессор для исполнения OCaml bytecode.",
+        "CPU реализован на FPGA.",
+        "Подход сочетает OCaml-окружение с аппаратной платформой.",
+        "Проект представлен отдельной публикацией с описанием реализации."
+      ],
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+          "date": "2026-12-12"
+        }
+      ],
+      "check": []
+    }
+  ]
+}
