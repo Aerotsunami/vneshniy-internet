@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-12",
+  "label": "Свежий выпуск",
+  "summary": "В выпуске — робот-доставщик Hyprlabs, обновление детектора SynthID, GPT-6.3 Astra, Rust-клиент Discord и умные устройства для дома.",
+  "materials": [
+    {
+      "id": "hyprlabs-shape-shifting-delivery-robot",
+      "title": "Соучредитель Zoox представил меняющего форму робота-доставщика",
+      "topic": "Робототехника",
+      "isAi": false,
+      "body": [
+        "Тим Kentley-Klay, соучредитель Zoox, запустил проект Hyprlabs и представил робота-доставщика с меняющейся формой.",
+        "Компания заявила о модели, которая исключает плату за доставку для клиентов.",
+        "Конкретные детали работы и коммерческого запуска пока ограничены представленным проектом."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+          "date": "2026-12-12"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "synthid-c2pa-detector",
+      "title": "Google научил SynthID Detector распознавать C2PA",
+      "topic": "Искусственный интеллект",
+      "isAi": true,
+      "body": [
+        "Google обновил SynthID Detector, добавив проверку метаданных C2PA.",
+        "Сервис должен находить больше примеров контента, созданного или измененного ИИ.",
+        "Detector также дает справочную информацию о том, как именно был сделан файл.",
+        "Сам SynthID показывает возможную ИИ-обработку, но сейчас поддерживается лишь небольшим числом компаний."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "date": "2026-12-11"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "gpt-63-astra",
+      "title": "OpenAI выпустил GPT-6.3 Astra с нативной поддержкой видео и аудио",
+      "topic": "Искусственный интеллект",
+      "isAi": true,
+      "body": [
+        "OpenAI представила GPT-6.3 Astra как более эффективный флагманский ИИ-релиз.",
+        "Модель может непосредственно воспринимать аудио и видео.",
+        "Ранее для обработки движения и звука требовались инструменты, превращающие их в кадры и текстовые расшифровки.",
+        "Нативная обработка должна устранить эту промежуточную цепочку."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "date": "2026-12-11"
+        },
+        {
+          "label": "Hacker News",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "date": "2026-12-11"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "discord-phoenix-rust",
+      "title": "Discord переписывает клиент на Rust",
+      "topic": "Мессенджеры",
+      "isAi": false,
+      "body": [
+        "Discord запускает новый клиент Phoenix, переписанный с Electron на Rust.",
+        "Новая реализация должна ускорить загрузку приложения.",
+        "Discord также рассчитывает снизить объем занимаемой памяти.",
+        "Изменение затрагивает производительность настольного клиента, а не сам протокол общения."
+      ],
+      "sources": [
+        {
+          "label": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+          "date": "2026-12-11"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "switchbot-hub-4",
+      "title": "SwitchBot Hub 4 получил экран, ручку и кнопки",
+      "topic": "Умный дом",
+      "isAi": false,
+      "body": [
+        "SwitchBot представил Hub 4 с небольшим цветным экраном.",
+        "Устройство добавляет поворотную ручку и четыре программируемые кнопки.",
+        "Hub 4 может объединять продукты SwitchBot и подключать их к Apple Home.",
+        "Связь с Apple экосистемой проводится по протоколу Matter."
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
+          "date": "2026-12-11"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "karman-hpu-data-centers",
+      "title": "Тепловой агрегат Karman рассчитан на охлаждение дата-центров",
+      "topic": "Стартапы",
+      "isAi": false,
+      "body": [
+        "Karman разрабатывает тепловой агрегат HPU для охлаждения дата-центров.",
+        "Его тепловой агрегат HPU рассчитан на перенос до 10 мегаватт тепла.",
+        "Karman заявляет, что одно такое устройство может заменить пять обычных чиллеров.",
+        "По расчетам компании, новый подход потребляет на 10% меньше энергии."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "date": "2026-12-11"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "voyager-1-reset",
+      "title": "NASA перезагрузило Voyager 1 после потери связи",
+      "topic": "Космос",
+      "isAi": false,
+      "body": [
+        "Аппарат Voyager 1 перестал обмениваться данными с Землей.",
+        "NASA попыталось восстановить связь через перезагрузку систем аппарата.",
+        "Зонд находится более чем в одном световом дне от Земли.",
+        "Возобновление связи остается ключевой задачей для дальнейшей работы дальнего космического зонда."
+      ],
+      "sources": [
+        {
+          "label": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+          "date": "2026-12-11"
+        }
+      ],
+      "check": []
+    }
+  ]
+}
