@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-15",
+  "label": "Свежий выпуск",
+  "summary": "В выпуске — беспилотные грузовики Kodiak для IKEA, голосовое управление компьютером OpenAI, выход AFRINIC из ликвидности и обновления Apple.",
+  "materials": [
+    {
+      "id": "kodiak-ikea-daily-driverless",
+      "title": "Kodiak запустил ежедневные беспилотные рейсы для IKEA",
+      "topic": "Беспилотный транспорт",
+      "isAi": false,
+      "body": [
+        "Kodiak AI вывела беспилотные полнокомплектные тягачи на регулярные рейсы по трассам Техаса.",
+        "Грузы для IKEA перевозятся ежедневно между Далласом и Хьюстоном.",
+        "В кабине больше нет человека-оператора безопасности.",
+        "Первая крупная веха включает поездку 5 декабря и завершает почти четыре года контролируемых испытаний."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+          "date": "2026-12-14"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+          "date": "2026-12-14"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "openai-skydive-computer-control",
+      "title": "OpenAI запускает Skydive для управления компьютером голосом",
+      "topic": "Искусственный интеллект",
+      "isAi": true,
+      "body": [
+        "OpenAI представила Skydive как новую функцию ChatGPT для macOS.",
+        "Сервис позволяет пользователю объяснять задачу голосом и наблюдать, как ИИ управляет приложениями.",
+        "OpenAI заявляет, что Skydive должен выполнять действия быстрее, чем человек.",
+        "В интерфейсе используется новая модель GPT-6.1 Terra и непрерывный режим работы с приложениями."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "date": "2026-12-14"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "date": "2026-12-14"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "afrinic-receivership-exit",
+      "title": "AFRINIC вышла из внешнего управления после решения суда",
+      "topic": "Интернет-инфраструктура",
+      "isAi": false,
+      "body": [
+        "Региональный реестр интернета AFRINIC вышел из режима внешнего управления.",
+        "Суд постановил, что результаты выборов должны оставаться в силе.",
+        "Это меняет юридический статус организации после периода receivership.",
+        "При этом у реестра остаются сорок нерешенных судебных дел."
+      ],
+      "sources": [
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562",
+          "date": "2026-12-14"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "xcode-copilot-agentic-tools",
+      "title": "Xcode 27.3 поддерживает GitHub Copilot и ИИ-агентов",
+      "topic": "Инструменты разработчиков",
+      "isAi": true,
+      "body": [
+        "Apple выпустила Xcode 27.3 с расширенной системой ИИ-помощников.",
+        "В встроенный coding assistant добавлена поддержка GitHub Copilot.",
+        "Обновление также расширяет возможности ИИ-агентов и набор их навыков.",
+        "Изменения направлены на добавление агентного программирования прямо в среду разработки."
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant/",
+          "date": "2026-12-14"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "ios-273-security-fixes",
+      "title": "iOS 27.3 закрывает более сотни проблем безопасности",
+      "topic": "Безопасность",
+      "isAi": false,
+      "body": [
+        "Apple выпустила iOS 27.3 с большим списком исправлений безопасности.",
+        "Подробности названы для более чем ста уязвимостей.",
+        "Обновление вышло одновременно с обновлениями интерфейсов и сервисов iPhone.",
+        "Исправления охватывают широкий перечень компонентов и являются практической частью релиза."
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/14/ios-27-3-has-fixes-for-100-security-issues-on-iphone-details-here/",
+          "date": "2026-12-14"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "nemesiis-agency-cyberattack",
+      "title": "NemesIIS используется в атаках на агентства США",
+      "topic": "Кибербезопасность",
+      "isAi": false,
+      "body": [
+        "Кибератакующие группы с китайским языковым профилем нацелились на NASA и Министерство энергетики США.",
+        "Для обхода защиты они использовали набор инструментов ARTEX и уязвимость NemesIIS.",
+        "По краткому описанию Register, путь от первичного проникновения до установки webshell занял менее тринадцати часов.",
+        "Дальнейшее развертывание в системе достигало уровня выполнения SYSTEM."
+      ],
+      "sources": [
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
+          "date": "2026-12-14"
+        },
+        {
+          "label": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+          "date": "2026-12-14"
+        }
+      ],
+      "check": []
+    }
+  ]
+}
