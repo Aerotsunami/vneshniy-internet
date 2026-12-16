@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-16",
+  "label": "Свежий выпуск",
+  "summary": "В выпуске — приложение с прогнозами задержек рейсов, ускоренное приложение Xbox, редактирование постов в Bluesky, разрешение для автопомощника Tesla и расширение аудиокниг Spotify.",
+  "materials": [
+    {
+      "id": "weather-channel-flights-app",
+      "title": "The Weather Channel выпустила приложение для прогнозов задержек",
+      "topic": "Мобильные приложения",
+      "isAi": false,
+      "body": [
+        "The Weather Channel выпустила для iPhone и iPad приложение Flights.",
+        "Новый сервис отслеживает рейсы и показывает вероятность задержки.",
+        "Он также объясняет предполагаемые причины сбоя по расписанию.",
+        "Появление приложения совпало с началом праздничного сезона путешествий."
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/15/flights-by-the-weather-channel-iphone-ipad/",
+          "date": "2026-12-16"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "xbox-app-rust-rewrite",
+      "title": "Microsoft переписала приложение Xbox на Rust",
+      "topic": "Игры и программы",
+      "isAi": false,
+      "body": [
+        "Microsoft переписала приложение Xbox для ПК на языке Rust.",
+        "По данным проекта, запуск приложения стал на 60% быстрее.",
+        "Потребление памяти сократилось на 70%.",
+        "Изменения затрагивают само приложение, а не игру или библиотеку Xbox в целом."
+      ],
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://labs.xbox.com/xbox-pc-app/",
+          "date": "2026-12-16"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "bluesky-edit-posts-beta",
+      "title": "Bluesky тестирует редактирование постов",
+      "topic": "Социальные сети",
+      "isAi": false,
+      "body": [
+        "Bluesky начала тестировать возможность редактировать уже опубликованные посты.",
+        "Функция доступна через раздел «Бета-функции» в настройках.",
+        "После публикации на исправления дается пять минут.",
+        "Сейчас можно изменять только текст: изображения и видео добавлять или удалять нельзя."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+          "date": "2026-12-15"
+        },
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/",
+          "date": "2026-12-15"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "tesla-eu-assisted-driving",
+      "title": "Tesla получила предварительное разрешение продавать автопомощник в ЕС",
+      "topic": "Автомобильные технологии",
+      "isAi": false,
+      "body": [
+        "Tesla получила предварительное одобрение на продажу своего assisted-driving-софта во всех 27 странах Евросоюза.",
+        "В европейской номенклатуре система называется Assisted Driving, а не Full Self-Driving.",
+        "Источник допускает появление программного обеспечения в машинах уже в следующем месяце.",
+        "Решение пока описано как предварительное разрешение, а не как запуск в конкретных автомобилях."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+          "date": "2026-12-15"
+        },
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2346897/tesla-wins-preliminary-approval-to-deploy-assisted-driving-in-the-eu/",
+          "date": "2026-12-15"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "spotify-audiobook-unlimited-catalog",
+      "title": "Spotify расширила подписки для аудиокниг",
+      "topic": "Стриминг",
+      "isAi": false,
+      "body": [
+        "Spotify расширила набор подписок и условий прослушивания аудиокниг.",
+        "В дополнение к существующему формату появился пакет с 30 часами.",
+        "Отдельный каталог из 10 000 названий доступен без лимита прослушивания.",
+        "В сервисе появились варианты подписки для семей и студентов."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
+          "date": "2026-12-15"
+        },
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/15/spotify-expands-audiobooks-with-unlimited-listening-catalog-new-plans/",
+          "date": "2026-12-15"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "gemini-mac-computer-use-free",
+      "title": "Google сделал Computer Use Gemini бесплатным на Mac",
+      "topic": "Искусственный интеллект",
+      "isAi": true,
+      "body": [
+        "Google сделал для пользователей macOS бесплатной функцию Gemini Computer Use.",
+        "Gemini может выполнять повторяющиеся действия в приложениях через фоновое окно.",
+        "Пользователь видит живое превью выполняемых шагов прямо в чате.",
+        "Среди примеров — извлечение технических характеристик из PDF и заполнение веб-форм."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "date": "2026-12-15"
+        },
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+          "date": "2026-12-16"
+        }
+      ],
+      "check": []
+    }
+  ]
+}
