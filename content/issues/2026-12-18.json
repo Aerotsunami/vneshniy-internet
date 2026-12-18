@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-18",
+  "label": "Свежий выпуск",
+  "summary": "В выпуске — уязвимости Cisco и 1Password, проект термоядерной электростанции Xcimer, контракт Scout с Audi и два новых ИИ-сервиса.",
+  "materials": [
+    {
+      "id": "cisco-10-firewall-flaw-active-attacks",
+      "title": "Уязвимость Cisco с рейтингом 10 уже используют в атаках",
+      "topic": "Кибербезопасность",
+      "isAi": false,
+      "body": [
+        "Для одного из сетевых продуктов Cisco опубликовали уязвимость с максимальным рейтингом 10.0.",
+        "CVE-2026-131524 позволяет атакующим получить root-доступ и выполнять произвольный код.",
+        "Источник сообщает, что уязвимость уже используется злоумышленниками.",
+        "Речь идёт о практической эксплуатации на сетевом периферийном оборудовании, а не только о теоретическом риске."
+      ],
+      "sources": [
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
+          "date": "2026-12-17"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "1password-linux-devices-bogus-interview",
+      "title": "1Password откажется от корпоративных Linux-устройств",
+      "topic": "Кибербезопасность",
+      "isAi": false,
+      "body": [
+        "1Password планирует отказаться от использования корпоративных устройств с Linux после инцидента безопасности.",
+        "По итогам расследования компания связывает инцидент с фиктивным собеседованием и проверкой кандидата.",
+        "В отчёте после инцидента перечислены недостатки защиты конечных точек и контроля выпуска ПО.",
+        "Изменение затрагивает рабочий парк компании: Linux будет исключён из корпоративной среды."
+      ],
+      "sources": [
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+          "date": "2026-12-18"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "xcimer-fusion-peer-reviewed-design",
+      "title": "Xcimer вывела проект лазерной электростанции на рецензирование",
+      "topic": "Энергетические технологии",
+      "isAi": false,
+      "body": [
+        "Xcimer Energy планирует использовать лазеры и расплавленную соль для выработки энергии.",
+        "В отличие от обычных планов стартапов, компания публикует рецензируемые научные работы.",
+        "Публикации описывают физическую основу первого предложенного проекта электростанции.",
+        "Это не запуск станции и не подтверждение коммерческой работы, а открытая проверка инженерного замысла."
+      ],
+      "sources": [
+        {
+          "label": "Wired",
+          "url": "https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/",
+          "date": "2026-12-18"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "scout-motors-audi-us-manufacturing",
+      "title": "Scout Motors начнёт выпускать внедорожник Audi для США",
+      "topic": "Автомобильная промышленность",
+      "isAi": false,
+      "body": [
+        "Volkswagen-овское подразделение Scout Motors станет контрактным производителем внедорожника Audi.",
+        "Объявленный автомобиль должен стать первым Audi, выпущенным в США.",
+        "Сообщение подчёркивает новую роль Scout Motors как производителя чужой марки.",
+        "Релиз пока описан как анонс производственной программы, а серийный выпуск ещё не начался."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/",
+          "date": "2026-12-17"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "anthropic-biology-claude-discoveries",
+      "title": "Anthropic выделит $100 млн на проверку открытий Claude в биологии",
+      "topic": "Искусственный интеллект",
+      "isAi": true,
+      "body": [
+        "Anthropic запускает программу грантов для проверки гипотез её ИИ-агентов в области биологии.",
+        "Клод-системы создали десятки тысяч возможных открытий на основе публичных данных геномики.",
+        "Компания готова выделить до $100 млн для привлечения молекулярных биологов к реальным экспериментам.",
+        "Инициатива направлена на то, чтобы проверить и подтвердить или опровергнуть сгенерированные ИИ предположения."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "date": "2026-12-18"
+        },
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
+          "date": "2026-12-18"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "tinysearch-agent-web-search-api",
+      "title": "TinySearch предлагает агентам отдельный API для поиска в сети",
+      "topic": "Искусственный интеллект",
+      "isAi": true,
+      "body": [
+        "На Product Hunt появился сервис TinySearch для поиска в интернете.",
+        "Продукт позиционируется как API для ИИ-агентов.",
+        "Сервис позволяет встроить веб-поиск в автоматизированные агенты.",
+        "Это специализированный инструмент для программных сценариев, а не обычная поисковая страница."
+      ],
+      "sources": [
+        {
+          "label": "Product Hunt",
+          "url": "https://www.producthunt.com/products/tinysearch",
+          "date": "2026-12-18"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "spitball-team-brainstorm-prototypes",
+      "title": "Spitball превращает командный мозговой штурм в прототипы",
+      "topic": "Инструменты для команд",
+      "isAi": false,
+      "body": [
+        "Новый сервис Spitball объявил о превращении командных мозговых штурмов в рабочие прототипы.",
+        "Продукт рассчитан на совместную генерацию и дальнейшую реализацию идей.",
+        "Описание подчёркивает переход от обсуждения к видимому результату.",
+        "Запуск представлен на Product Hunt как практический инструмент для командных сессий."
+      ],
+      "sources": [
+        {
+          "label": "Product Hunt",
+          "url": "https://www.producthunt.com/products/spitball",
+          "date": "2026-12-18"
+        }
+      ],
+      "check": []
+    }
+  ]
+}
