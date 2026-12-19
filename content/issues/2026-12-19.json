@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-19",
+  "label": "Свежий выпуск",
+  "summary": "В выпуске — атака хакерского средства Turntag на системы водоснабжения США, утечки пограничных данных, поддержка постквантовых SSH-ключей в GitLab и новые ИИ-продукты Google и Perplexity.",
+  "materials": [
+    {
+      "id": "turntag-water-system-cyberweapon",
+      "title": "Turntag атаковал системы водоснабжения США",
+      "topic": "Кибербезопасность",
+      "isAi": false,
+      "body": [
+        "В сообщениях о cyber-инцидентах в США упоминается ранее не известное вредоносное средство Turntag.",
+        "Его используют в атаках на промышленные системы, управляющие объектами инфраструктуры.",
+        "Turntag стал десятым известным штаммом вредоносного ПО для систем ICS.",
+        "Речь идёт о конкретном инциденте в системах водоснабжения, а не только о теоретической угрозе для инфраструктуры."
+      ],
+      "sources": [
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+          "date": "2026-12-19"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "border-control-data-exposures",
+      "title": "Утечки пограничных данных затронули не только знаменитостей",
+      "topic": "Цифровая приватность",
+      "isAi": false,
+      "body": [
+        "Раскрытые данные о путешественниках затронули гораздо более широкую аудиторию, чем известные личности.",
+        "После публикации WIRED о распространённых утечках несколько стран начали расследования выявленных недостатков.",
+        "Пострадавшие люди не получили уведомлений о возможных рисках для приватности.",
+        "Вопрос оказался связан не только с репутацией отдельных знаменитостей, но и с защитой данных всех затронутых путешественников."
+      ],
+      "sources": [
+        {
+          "label": "Wired",
+          "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+          "date": "2026-12-19"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "gitlab-post-quantum-ssh",
+      "title": "GitLab поддержала постквантовые SSH-ключи",
+      "topic": "Информационная безопасность",
+      "isAi": false,
+      "body": [
+        "GitLab.com добавил поддержку постквантовых SSH-ключей.",
+        "Новый вариант ключей рассчитан на защиту удалённого доступа к репозиториям.",
+        "Возможность появилась у облачного сервиса GitLab.com.",
+        "Это практическое изменение криптографической поддержки в среде разработки."
+      ],
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+          "date": "2026-12-19"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "gemini-helium-lightweight-model",
+      "title": "Google выпустил лёгкую модель Gemini Helium",
+      "topic": "Искусственный интеллект",
+      "isAi": true,
+      "body": [
+        "Google объявила о доступности модели Gemini Helium.",
+        "Helium заменяет вышедшую месяцем ранее Gemini 4 Hydrogen.",
+        "Новая модель превосходит Hydrogen, при этом использует меньше токенов.",
+        "Google позиционирует Helium как более лёгкий вариант ИИ-модели."
+      ],
+      "sources": [
+        {
+          "label": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+          "date": "2026-12-18"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "perplexity-engineering-agent",
+      "title": "Perplexity представила агента для инженерных задач",
+      "topic": "Искусственный интеллект",
+      "isAi": true,
+      "body": [
+        "Perplexity добавила в свой сервис нового агента под названием Perplexity for Engineering.",
+        "Агент рассчитан на работу с инженерными задачами.",
+        "По описанию продукта, он объединяет несколько моделей в общей работе.",
+        "Новый агент расширяет уже разнообразную линейку инструментов Perplexity."
+      ],
+      "sources": [
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
+          "date": "2026-12-18"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "spacex-starship-double-catch",
+      "title": "SpaceX снова попробует поймать обе ступени Starship",
+      "topic": "Космические технологии",
+      "isAi": false,
+      "body": [
+        "SpaceX планирует очередную попытку одновременного перехвата Starship и его ускорителя Super Heavy.",
+        "Попытка должна состояться в ближайшие выходные.",
+        "Компания хочет поймать корабль и первую ступень за один запуск.",
+        "Это повторная попытка: до успешного «двойного ловля» компания пока возвращается к испытанию той же операции."
+      ],
+      "sources": [
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/",
+          "date": "2026-12-18"
+        }
+      ],
+      "check": []
+    }
+  ]
+}
