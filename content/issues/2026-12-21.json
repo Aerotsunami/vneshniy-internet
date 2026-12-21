@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-21",
+  "label": "Свежий выпуск",
+  "summary": "В выпуске — утечки данных клиентов Coinbase и Eurostar, атака на Royal College of Surgeons, запуск Pi Roam и интеграция Amazon с ИИ-помощником Instinct.",
+  "materials": [
+    {
+      "id": "coinbase-customer-data-breach",
+      "title": "Данные клиентов Coinbase раскрыты через партнёра по верификации",
+      "topic": "Кибербезопасность",
+      "isAi": false,
+      "body": [
+        "Хакеры получили доступ к персональным данным клиентов Coinbase, которые хранил сторонний провайдер идентификации Au10tix.",
+        "Утечка затронула имена, даты рождения и номера государственных удостоверений.",
+        "Coinbase предупреждает, что раскрытые сведения могут использоваться для выдачи злоумышленников за пользователей.",
+        "Компания также связывает утечку с риском более убедительных фишинговых сообщений."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "date": "2026-12-21"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "earendil-pi-roam-agentic-os",
+      "title": "Earendil выпустила open-source ОС для ИИ-агентов",
+      "topic": "Искусственный интеллект",
+      "isAi": true,
+      "body": [
+        "Earendil, создатель coding harness Pi, запустила операционную систему для ИИ-агентов Pi Roam.",
+        "Проект распространяется как открытое программное обеспечение.",
+        "Компания одновременно сообщила о привлечении $25 млн в рамках seed-раунда.",
+        "Запуск связывает новое агентное ПО с уже существовавшим инструментом Pi."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "date": "2026-12-21"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "google-antigravity-mobile-app",
+      "title": "Google запустил Antigravity на Android и iPhone",
+      "topic": "Новые приложения",
+      "isAi": false,
+      "body": [
+        "Google выпустил приложение Antigravity для Android и iOS.",
+        "Релиз стал доступен на обеих мобильных платформах после предыдущего запуска Googlebook.",
+        "Конкретный набор функций приложения в доступном описании не раскрывается.",
+        "Появление Antigravity расширяет мобильную линейку продуктов Google."
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
+          "date": "2026-12-21"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "darkroom-7-8-live-comparison",
+      "title": "Darkroom 7.8 добавил сравнение до и после в реальном времени",
+      "topic": "Фото и приложения",
+      "isAi": false,
+      "body": [
+        "Darkroom выпустил версию 7.8 для iPhone, iPad и Mac.",
+        "Новая функция показывает изменения фотографий на живом сравнении до и после редактирования.",
+        "Редактирование теперь можно сохранить одним нажатием.",
+        "Обновление также позволяет приватно делиться любимыми пресетами."
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/21/darkroom-7-8-split-compare-quick-save/",
+          "date": "2026-12-21"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "instinct-amazon-ai-shopping",
+      "title": "Instinct получил доступ к товарам Amazon для ИИ-покупок",
+      "topic": "Искусственный интеллект",
+      "isAi": true,
+      "body": [
+        "Instinct заключил партнёрство с Amazon и получил разрешение включать товарные предложения площадки в рекомендации своего ИИ-агента.",
+        "Это первый сторонний личный ИИ-помощник с одобренной интеграцией для покупок на Amazon.",
+        "Сам Instinct теперь ищет товары для пользователя прямо в iMessage.",
+        "Для оформления заказа пользователь по-прежнему должен использовать Alexa."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+          "date": "2026-12-21"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+          "date": "2026-12-21"
+        },
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/21/amazon-shopping-imessage-instinct/",
+          "date": "2026-12-21"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "royal-college-surgeons-cyberattack",
+      "title": "Royal College of Surgeons восстанавливает ИТ-системы после атаки",
+      "topic": "Кибербезопасность",
+      "isAi": false,
+      "body": [
+        "Royal College of Surgeons сообщил о кибератаке и начал очищать и восстанавливать ИТ-системы.",
+        "Из-за этого стажёры-врачи на несколько недель лишились доступа к документам об обучении.",
+        "Оценки специалистов были перенесены.",
+        "Инцидент затронул практическую работу колледжа и системы подготовки врачей."
+      ],
+      "sources": [
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/21/royal-college-of-surgeons-scrubs-it-systems-after-cyberattack/5317923",
+          "date": "2026-12-21"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "eurostar-third-party-breach",
+      "title": "У клиентов Eurostar раскрыты данные в результате взлома стороннего ПО",
+      "topic": "Кибербезопасность",
+      "isAi": false,
+      "body": [
+        "Железнодорожный оператор Eurostar предупредил пассажиров о возможной утечке данных.",
+        "Угроза связана с компрометацией стороннего программного обеспечения.",
+        "Могли быть раскрыты сведения о клиентах и бронированиях.",
+        "Инцидент стал одним из нескольких крупных событий с утечками данных в этот день."
+      ],
+      "sources": [
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895",
+          "date": "2026-12-21"
+        }
+      ],
+      "check": []
+    }
+  ]
+}
