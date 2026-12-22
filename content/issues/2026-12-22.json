@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-22",
+  "label": "Свежий выпуск",
+  "summary": "В выпуске — запуск производства дешёвого электропикапа Slate, судебная претензия FTC к Roblox, крупный сбой Xbox Live, новые API Bosch и новые сети ИИ-агентов Meta.",
+  "materials": [
+    {
+      "id": "slate-electric-truck-production",
+      "title": "Slate запустила производство простого электропикапа",
+      "topic": "Транспорт",
+      "isAi": false,
+      "body": [
+        "Стартап Slate Auto подтвердил начало производства своего недорогого электрического пикапа.",
+        "Техническое предложение построено вокруг простого серого кузова и минимального набора технологий.",
+        "Начальная цена грузовика заявлена на уровне $24 950.",
+        "Переход к производству означает практическое развитие проекта после предыдущих анонсов."
+      ],
+      "sources": [
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2353765/slate-no-frills-ev-pickup-in-production-us/",
+          "date": "2026-12-22"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+          "date": "2026-12-21"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "roblox-ftc-child-safety-lawsuit",
+      "title": "FTC подала иск к Roblox из-за безопасности детей",
+      "topic": "Цифровая безопасность",
+      "isAi": false,
+      "body": [
+        "FTC совместно с властями Пенсильвании и Юты подала иск против Roblox и его CEO Дэвида Басзуки.",
+        "Регуляторы обвиняют компанию в вводящих в заблуждение заявках о защите детей и в недостаточной охране персональных данных подростков.",
+        "В иске упомянуты фильтрация чатов и заявленная совместимость с COPPA.",
+        "Компания должна ответить на обвинения в обмане родителей по поводу встроенных средств безопасности."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+          "date": "2026-12-22"
+        },
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
+          "date": "2026-12-22"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "xbox-live-major-outage",
+      "title": "Крупный сбой Xbox Live нарушил вход и запуск игр",
+      "topic": "Сервисы",
+      "isAi": false,
+      "body": [
+        "Службы Xbox Live пережили крупный сбой и оставили пользователей не в состоянии войти в аккаунты.",
+        "Проблемы затронули запуск большинства игр и приложений.",
+        "Сбой также мешал работе социальной части экосистемы.",
+        "Сообщения о сбоях поступали по всему миру после начала инцидента утром."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+          "date": "2026-12-22"
+        },
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2353777/xbox-outage-december-2026/",
+          "date": "2026-12-22"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "bosch-heat-pump-apis",
+      "title": "Bosch запустила API для управления тепловыми насосами",
+      "topic": "Инструменты разработки",
+      "isAi": false,
+      "body": [
+        "Bosch выпустила официальные API для тепловых насосов компании.",
+        "Интерфейсы обеспечивают локальный и удалённый доступ.",
+        "Их появление позволяет разработчикам строить собственные приложения и интеграции для бытового оборудования.",
+        "Проект опубликован через официальный портал Bosch Home Comfort Group."
+      ],
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://developer.bosch-homecomfortgroup.com/",
+          "date": "2026-12-22"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "meta-muse-agent-network",
+      "title": "Meta научила ИИ-агентов Muse общаться друг с другом",
+      "topic": "Искусственный интеллект",
+      "isAi": true,
+      "body": [
+        "Meta запустила Muse Network для взаимодействия личных ИИ-агентов.",
+        "Агенты Muse разных пользователей могут обмениваться данными и согласовывать общие цели.",
+        "Новый режим должен помочь со совместным планированием событий.",
+        "Сетевая функция связывает агенты участников семьи, друзей и коллег."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+          "date": "2026-12-22"
+        },
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+          "date": "2026-12-21"
+        },
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
+          "date": "2026-12-21"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "linux-74-release",
+      "title": "Linux выпустил ядро версии 7.4",
+      "topic": "Открытые технологии",
+      "isAi": false,
+      "body": [
+        "Разработчики объявили о выпуске ядра Linux 7.4.",
+        "Новая версия появилась в официальном рассылочном анонсе проекта.",
+        "Сообщение фиксирует релиз как очередной этап развития ядра.",
+        "Детали изменений должны уточняться по коммитам и материалам сопутствующего выпуска."
+      ],
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://lore.kernel.org/lkml/CAHk-=wjv+K2fdecBN=0Sv4dVO2ycdBzM=dHT96_zQk9w7rkzhg@mail.gmail.com/",
+          "date": "2026-12-22"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "openwrt-critical-vulnerability-fix",
+      "title": "OpenWrt 25.12.7 исправил критическую уязвимость",
+      "topic": "Кибербезопасность",
+      "isAi": false,
+      "body": [
+        "Вышла версия OpenWrt 25.12.7 с исправлением критической уязвимости.",
+        "Обновление затрагивает прошивку популярной open-source платформы для сетевых устройств.",
+        "Релиз имеет практическое значение для владельцев маршрутизаторов и сетевой инфраструктуры.",
+        "Рекомендуется сверяться с техническими примечаниями релиза перед развёртыванием обновления."
+      ],
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://lwn.net/Articles/1115634/",
+          "date": "2026-12-22"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "eff-just-the-links-extension",
+      "title": "EFF выпустила расширение без ИИ-панелей поиска",
+      "topic": "Приватность",
+      "isAi": false,
+      "body": [
+        "EFF представила браузерное расширение «Just the Links».",
+        "Оно убирает ИИ-сводки из выдачи Google и Bing.",
+        "При этом расширение сохраняет обычные ссылки поиска.",
+        "Проект выступает как workaround для более привычного вида результатов."
+      ],
+      "sources": [
+        {
+          "label": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+          "date": "2026-12-21"
+        }
+      ],
+      "check": []
+    }
+  ]
+}
