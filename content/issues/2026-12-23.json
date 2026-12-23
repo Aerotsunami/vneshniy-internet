@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-23",
+  "label": "Свежий выпуск",
+  "summary": "В выпуске — роботакси Lucid, полное восстановление Starship, открытая модель GLM-5.4, новые ограничения Claude и практические обновления для Android Auto и Mac.",
+  "materials": [
+    {
+      "id": "lucid-first-commercial-robotaxis",
+      "title": "Lucid поставила первой партии готовые к работе роботакси",
+      "topic": "Транспорт",
+      "isAi": false,
+      "body": [
+        "Lucid отправила в Калифорнию первую партию коммерчески готовых роботакси.",
+        "Машины предназначены для совместного проекта с Uber и Nuro.",
+        "По данным TechCrunch, прошло менее 18 месяцев с объявления партнёрства до этой поставки.",
+        "Для Lucid это переход от тестового этапа к реальной подготовке совместного роботакси-сервиса."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+          "date": "2026-12-23"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "spacex-full-starship-recovery",
+      "title": "SpaceX впервые восстановила Starship и ускоритель вместе",
+      "topic": "Космос",
+      "isAi": false,
+      "body": [
+        "SpaceX впервые после одного испытательного полёта получила и корабль Starship, и его тяжёлый ускоритель.",
+        "Это означает полный комплект восстанавливаемых элементов для повторного использования.",
+        "16-й полёт стал первым случаем одновременного возврата обоих компонентов.",
+        "Для программы орбитальных запусков такой итог важнее отдельного успешного приземления одной ступени."
+      ],
+      "sources": [
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
+          "date": "2026-12-23"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+          "date": "2026-12-22"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "glm-54-weights-release",
+      "title": "Опубликованы веса открытой модели GLM-5.4",
+      "topic": "Искусственный интеллект",
+      "isAi": true,
+      "body": [
+        "Z.ai опубликовала веса модели GLM-5.4.",
+        "Файлы доступны через репозиторий zai-org на Hugging Face.",
+        "Публикация позволяет пользователям загрузить модель и использовать её для собственных развёртываний.",
+        "В сообщении Hacker News релиз представлен как готовый выпуск весов, а не только анонс модели."
+      ],
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://huggingface.co/zai-org/GLM-5.4",
+          "date": "2026-12-23"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "claude-56-safeguard-throttle",
+      "title": "Claude ограничили в математике и работе с предобучением ИИ",
+      "topic": "Искусственный интеллект",
+      "isAi": true,
+      "body": [
+        "Anthropic выпустила Claude Opus 5.6 и Claude Sonnet 5.6.",
+        "Компания добавила консервативные ограничения для Claude по запросам на предобучение новых ИИ-моделей.",
+        "По сообщению The Verge, сервис также начал отказывать в большом объёме математических задач.",
+        "Anthropic обосновала меры высокой способностью новых моделей и необходимостью новых защит."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "date": "2026-12-23"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "android-auto-widgets-coming",
+      "title": "В Android Auto готовятся виджеты",
+      "topic": "Мобильные сервисы",
+      "isAi": false,
+      "body": [
+        "Google готовится добавить виджеты в Android Auto.",
+        "Компания обещала такую функцию раньше в этом году.",
+        "Новинка должна вывести полезные элементы интерфейса прямо на экран автомобиля.",
+        "По данным Engadget, она может появиться в ближайшее время."
+      ],
+      "sources": [
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2354962/android-auto-getting-widgets-what-we-know/",
+          "date": "2026-12-23"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "snugward-api-key-cleaner",
+      "title": "Snugward ищет утечки API-ключей на Mac",
+      "topic": "Инструменты разработки",
+      "isAi": false,
+      "body": [
+        "На Product Hunt появился продукт Snugward.",
+        "Он проверяет Mac на утёкшие API-ключи.",
+        "В описание также входит очистка ненужного мусора.",
+        "Инструмент ориентирован на владельцев Mac, которые хотят быстрее обнаружить случайно сохранённые секреты."
+      ],
+      "sources": [
+        {
+          "label": "Product Hunt",
+          "url": "https://www.producthunt.com/products/snugward",
+          "date": "2026-12-23"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "nasa-emergency-spacewalk-thermal",
+      "title": "NASA назначила внеплановые выходы в открытый космос",
+      "topic": "Космос",
+      "isAi": false,
+      "body": [
+        "NASA запланировала внеплановые выходы астронавтов в открытый космос.",
+        "Поводом стала проблема с системой терморегулирования станции.",
+        "Агентство решило действовать оперативно из-за необходимости восстановить охлаждение.",
+        "Ars Technica отмечает, что ранее NASA уже быстро реагировала на подобные проблемы охлаждения."
+      ],
+      "sources": [
+        {
+          "label": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+          "date": "2026-12-22"
+        }
+      ],
+      "check": []
+    }
+  ]
+}
