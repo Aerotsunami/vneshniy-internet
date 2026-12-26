@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-26",
+  "label": "Свежий выпуск",
+  "summary": "В выпуске — релиз FreeBSD 15.2, отключение карт в StarCraft 2 из-за WannaCry, разрешение на добычу на дне океана, бесплатные Skills Gemini и новые проекты для Home Assistant и чтения PDF.",
+  "materials": [
+    {
+      "id": "freebsd-152-release",
+      "title": "Опубликован релиз FreeBSD 15.2",
+      "topic": "Операционные системы",
+      "isAi": false,
+      "body": [
+        "Проект FreeBSD объявил выпуск версии 15.2.",
+        "Анонс размещён на официальном сайте проекта.",
+        "Пользователям следует свериться с официальными примечаниями перед установкой или обновлением."
+      ],
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://www.freebsd.org/releases/15.2R/announce/",
+          "date": "2026-12-26"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "starcraft-wannacry-map-publishing",
+      "title": "Blizzard отключила публикацию карт в StarCraft 2",
+      "topic": "Кибербезопасность",
+      "isAi": false,
+      "body": [
+        "В StarCraft 2 отключили возможность публиковать пользовательские карты.",
+        "Об этом сообщили в официальном форуме Blizzard.",
+        "Причиной названа угроза, связанная с вредоносным ПО WannaCry.",
+        "Авторы сообщают, что ограничение затронуло именно публикацию карт."
+      ],
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+          "date": "2026-12-26"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "deep-sea-mining-permit",
+      "title": "TMC получила зелёный свет на добычу на дне океана",
+      "topic": "Глубоководная добыча",
+      "isAi": false,
+      "body": [
+        "The Metals Company заявила о получении одобрения на план добычи полезных ископаемых на глубинах океана.",
+        "Администрация Трампа сертифицировала проект компании.",
+        "Это очередной шаг в споре о правилах глубокоморской добычи.",
+        "Демократы и законодатели из других стран раскритиковали попытку в одностороннем порядке разрешить работу в морском грунте во время международных переговоров."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+          "date": "2026-12-26"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "gemini-gems-skills",
+      "title": "Gems Gemini превратились в бесплатные Skills",
+      "topic": "ИИ-продукты",
+      "isAi": true,
+      "body": [
+        "Google превратил Gems в Gemini в так называемые Skills.",
+        "Новая функция рассчитана на более удобное использование ИИ-подсказок.",
+        "Возможность стала доступна всем пользователям Gemini, а не только подписчикам платного плана.",
+        "Это расширяет набор готовых настроек взаимодействия с ассистентом."
+      ],
+      "sources": [
+        {
+          "label": "Wired",
+          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+          "date": "2026-12-26"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "home-assistant-touch-screens",
+      "title": "Для сенсорных экранов Home Assistant появился готовый проект",
+      "topic": "Умный дом",
+      "isAi": false,
+      "body": [
+        "Разработчик опубликовал решение для сенсорных экранов Home Assistant.",
+        "Проект использует ESPHome и LVGL.",
+        "Автор описывает конфигурацию как простую и удобную.",
+        "Репозиторий предлагает готовую основу для самостоятельной сборки интерфейса."
+      ],
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+          "date": "2026-12-26"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "bookworm-3d-pdf-reader",
+      "title": "Bookworm представил 3D-ридер для PDF",
+      "topic": "Новые приложения",
+      "isAi": false,
+      "body": [
+        "В GitHub появился проект Bookworm.",
+        "Он позиционируется как трёхмерный PDF-ридер.",
+        "Исходный код опубликован в открытом репозитории.",
+        "Проект предлагает альтернативный способ просматривать PDF-документы."
+      ],
+      "sources": [
+        {
+          "label": "Hacker News",
+          "url": "https://github.com/resarytrew/bookworm",
+          "date": "2026-12-26"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "walmart-apple-pay-online",
+      "title": "Walmart снова запустил Apple Pay в онлайн-покупках",
+      "topic": "Онлайн-платежи",
+      "isAi": false,
+      "body": [
+        "Apple Pay снова появился в онлайн-магазине Walmart.",
+        "Опция стала доступна при оформлении покупок на удалённых каналах продавца.",
+        "Ранее её поддержка исчезла примерно на месяц.",
+        "Компания подтверждает планы полного запуска Apple Pay для интернет-покупателей в начале 2027 года."
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
+          "date": "2026-12-25"
+        }
+      ],
+      "check": []
+    }
+  ]
+}
