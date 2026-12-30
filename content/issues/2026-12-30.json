@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-30",
+  "label": "Свежий выпуск",
+  "summary": "В выпуске — ограничения Snapchat для подростков, подтверждение возраста в Apple Accounts, новая защита Gemini от кражи кода, запуск приложения Hermes Mobile, Freenet 1.0, погодный Wislet и бесплатный Kugelblitz для Mac.",
+  "materials": [
+    {
+      "id": "snapchat-teen-90-minute-limit",
+      "title": "Snapchat ввёл 90‑минутный лимит для подростков",
+      "topic": "Безопасность пользователей",
+      "isAi": false,
+      "body": [
+        "Snapchat договорился с властями о наборе мер детской безопасности.",
+        "В качестве компромисса сервис введёт 90‑минутный дневной лимит времени для пользователей‑подростков.",
+        "Также будут действовать ночные ограничения и появятся новые способы управления алгоритмической лентой.",
+        "Соглашение охватило 39 штатов и территорий США, а Snapchat выплатит в рамках урегулирования 350 миллионов долларов."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+          "date": "2026-12-30"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "apple-california-account-age-confirmation",
+      "title": "Apple подтвердит возраст для новых аккаунтов в Калифорнии",
+      "topic": "Регулирование аккаунтов",
+      "isAi": false,
+      "body": [
+        "Apple начала проверку возраста для новых Apple Accounts в Калифорнии.",
+        "Изменение следует из местного закона об возрастной идентификации.",
+        "Apple опубликовала новый справочный документ и сообщила о вступлении требований в силу уже сегодня.",
+        "Это добавляет ещё один этап при создании аккаунта для пользователей Калифорнии."
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
+          "date": "2026-12-30"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "gemini-code-theft-fbi",
+      "title": "Кража кода Gemini привела к расследованию ФБР",
+      "topic": "Безопасность ИИ",
+      "isAi": true,
+      "body": [
+        "ФБР расследует кибератаку на Google, в ходе которой злоумышленники получили код двух недавно выпущенных моделей Gemini.",
+        "По сообщению с ссылкой на человека, знакомого с ситуацией, Google сотрудничает с агентством.",
+        "Наблюдатели пока не знают полный объём похищенных данных.",
+        "Инцидент затрагивает как защиту моделей искусственного интеллекта, так и внутреннюю разработку Google."
+      ],
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "date": "2026-12-30"
+        },
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+          "date": "2026-12-29"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "hermes-mobile-agent-launch",
+      "title": "Hermes Mobile запустил управление локальным ИИ‑агентом",
+      "topic": "Мобильные ИИ-приложения",
+      "isAi": true,
+      "body": [
+        "Nous Research выпустила приложение Hermes Mobile для iPhone и iPad.",
+        "Программа позволяет управлять собственно размещённым AI-агентом Hermes.",
+        "Запуск состоялся после публичной бета-тестирования через TestFlight.",
+        "Бета-период начался в конце октября, а теперь приложение доступно в App Store."
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/",
+          "date": "2026-12-29"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "freenet-1-decentralized-web",
+      "title": "Freenet вышел в версии 1.0",
+      "topic": "Децентрализованный интернет",
+      "isAi": false,
+      "body": [
+        "Проект Freenet объявил о выпуске версии 1.0.",
+        "Он предлагает децентрализованную альтернативу привычной структуре веба.",
+        "За 27 лет существования замысел проекта заметно изменился.",
+        "Флагманская гарантия конфиденциальности, которая долго фигурировала в видении проекта, не вошла в готовую версию."
+      ],
+      "sources": [
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588",
+          "date": "2026-12-30"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "wislet-3d-weather-island",
+      "title": "Wislet превратил погоду в живой 3D‑остров",
+      "topic": "Новые приложения",
+      "isAi": false,
+      "body": [
+        "На Product Hunt появился сервис Wislet.",
+        "Он показывает погоду в виде небольшого живого трёхмерного острова.",
+        "Идея заменяет привычную текстовую и графическую сводку визуальным маленьким миром.",
+        "Продукт предлагает наглядный способ следить за местным прогнозом."
+      ],
+      "sources": [
+        {
+          "label": "Product Hunt",
+          "url": "https://www.producthunt.com/products/wislet",
+          "date": "2026-12-30"
+        }
+      ],
+      "check": []
+    },
+    {
+      "id": "kugelblitz-free-mac-3d-atlas",
+      "title": "Kugelblitz дал Mac бесплатную 3D‑альтернативу Google Earth",
+      "topic": "Карты и навигация",
+      "isAi": false,
+      "body": [
+        "Для macOS выпустили бесплатное приложение Kugelblitz.",
+        "Оно предлагает виртуальный трёхмерный атлас Земли.",
+        "Пользователи могут перемещаться по карте и приближать интересующие места.",
+        "Приложение позиционируется как бесплатная альтернатива Google Earth."
+      ],
+      "sources": [
+        {
+          "label": "Wired",
+          "url": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
+          "date": "2026-12-30"
+        }
+      ],
+      "check": []
+    }
+  ]
+}
